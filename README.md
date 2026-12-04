@@ -97,7 +97,7 @@ Photos are private objects in DigitalOcean Spaces. The browser never talks to th
 
 Features available without an account:
 
-- Catalogue of 40 shoes from SCARPA, La Sportiva, Evolv, Tenaya, Mad Rock and Unparallel. Each has an official source URL and a review date. Search and the brand, downturn, stiffness and closure filters are kept in the URL.
+- Catalogue of 20 shoes from SCARPA, La Sportiva, Evolv, Tenaya, Mad Rock and Unparallel. Each has an official source URL and a review date. Search and the brand, downturn, stiffness and closure filters are kept in the URL.
 - Questionnaire and recommendations. Users enter foot measurements, foot shape, experience, discipline and fit preference, and every choice can be set to Unsure. The result is up to three shoes with reasons and trade-offs.
 - Size references for five exact SCARPA variants, taken from the manufacturer. Other models show that no reference is available.
 - Comparison of up to three shoes, with a shareable URL and an option to show only the rows that differ.
@@ -196,14 +196,14 @@ cp .env.example .env   # then edit the values
 - `SPACES_ENDPOINT`, `SPACES_BUCKET`, `SPACES_ACCESS_KEY_ID`, `SPACES_SECRET_ACCESS_KEY`: DigitalOcean Spaces.
 - `GOOGLE_PLACES_API_KEY`: Google Places API (New).
 
-Secrets must not be committed or given a `NEXT_PUBLIC_` prefix. Credentials sent to TA.
+Secrets must not be committed or given a `NEXT_PUBLIC_` prefix.
 
 ### 7.4 Database
 
 ```
 createdb shoe_beta
 npm run db:deploy      # apply all migrations
-npm run db:seed        # load the 40-shoe catalogue (safe to repeat; keeps edits)
+npm run db:seed        # load the 20-shoe catalogue (safe to repeat; keeps edits)
 ```
 
 To change the schema, run `npm run db:migrate -- --name NAME` and commit the migration it creates. `npm run db:studio` opens Prisma Studio. Restart the dev server after migrating.
