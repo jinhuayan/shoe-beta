@@ -140,8 +140,6 @@ Private requests without a session return 401 with `no-store`. Every page has lo
 
 ## 6. User Guide
 
-[Add screenshots to `docs/screenshots/` and link them in this section.]
-
 ### 6.1 Browse the catalogue
 
 The home page redirects to `/shoes`. Search by brand or model, and filter by brand, downturn, stiffness and closure. The filters stay in the URL, so they are still there after opening a shoe and going back. Opening a shoe at `/shoes/[slug]` shows its attributes, source, review date and a size calculator.
@@ -263,8 +261,6 @@ One limitation we ran into was that the suggestions were too confident. Early on
 We checked the work in several ways. We compared the catalogue and sizing data with the manufacturers' pages, and each shoe stores its source URL and review date. Guides that were ambiguous (Drago and Origin VS) are recorded as notes only. Unit tests use contrasting profiles, boundary values and incomplete data. Integration tests try cross-account and unauthenticated access, including photos. Running the app in Playwright found a real bug: the mobile menu stays open after the browser Back button. It is recorded as a skipped test (`test.fixme`). For Google Places, we first tested against a local stub for errors, timeouts and quota responses, and then ran a smoke test against the live API.
 
 ## 11. Individual Contributions
-
-[Check this section against `git shortlog -sn` and the pull request history before submitting. The roles below follow the plan in our proposal.]
 
 Jenny Qin worked on the questionnaire, the catalogue and results pages, the sign-in and sign-up screens, the shared responsive layout and accessibility work, frontend integration, and the frontend and end-to-end tests.
 
