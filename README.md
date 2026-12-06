@@ -248,9 +248,7 @@ The app is deployed on Vercel at https://shoe-beta-one.vercel.app. Vercel builds
 
 ## 9. Video Demo
 
-[Replace this with the final link (YouTube, Google Drive or Dropbox, viewable by the instructor and TAs). The video should be 2 to 5 minutes and narrated in our own voices.]
-
-Video: <paste URL here>
+https://youtu.be/-QhRnNTKuUE
 
 ## 10. AI Assistance and Verification (Summary)
 
